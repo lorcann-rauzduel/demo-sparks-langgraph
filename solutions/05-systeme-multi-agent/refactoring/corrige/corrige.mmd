@@ -1,0 +1,36 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__("[<p>__start__</p>]"):::first
+	write_brief(write_brief)
+	supervisor(supervisor)
+	write_report(write_report)
+	check(check)
+	__end__("[<p>__end__</p>]"):::last
+	__start__ --> write_brief;
+	check -.-> __end__;
+	check -.-> write_report;
+	research\3a__end__ --> supervisor;
+	supervisor -.-> research\3a__start__;
+	supervisor -.-> write_report;
+	write_brief --> supervisor;
+	write_report --> check;
+	subgraph research
+	research\3a__start__(<p>__start__</p>)
+	research\3amodel(model)
+	research\3atools(tools<hr/><small><em>__tools = web_search</em></small>)
+	research\3aToolCallLimitMiddleware\5bweb_search\5d\2eafter_model("ToolCallLimitMiddleware[web_search].after_model")
+	research\3a__end__(<p>__end__</p>)
+	research\3aToolCallLimitMiddleware\5bweb_search\5d\2eafter_model -.-> research\3a__end__;
+	research\3aToolCallLimitMiddleware\5bweb_search\5d\2eafter_model -.-> research\3amodel;
+	research\3aToolCallLimitMiddleware\5bweb_search\5d\2eafter_model -.-> research\3atools;
+	research\3a__start__ --> research\3amodel;
+	research\3amodel --> research\3aToolCallLimitMiddleware\5bweb_search\5d\2eafter_model;
+	research\3atools -.-> research\3amodel;
+	end
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

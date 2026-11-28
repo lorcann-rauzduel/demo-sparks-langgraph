@@ -1,0 +1,14 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "deep-research": "./deep-research/src/deep_research/studio.py:graph",
+    "day1-toy-graph": "./examples/day1/02_toy_graph.py:graph",
+    "day1-agent-graph": "./examples/day1/07_agent_graph.py:graph",
+    "day2-graph-and-chain": "./examples/day2/01_graph_and_chain.py:graph",
+    "day2-subgraphs": "./examples/day2/02_subgraphs.py:shared",
+    "day2-subagent": "./examples/day2/03_research_subagent.py:supervisor",
+    "day2-handoff": "./examples/day2/03b_handoff.py:graph",
+    "day2-supervisor": "./examples/day2/04_deep_research.py:graph"
+  },
+  "env": ".env"
+}

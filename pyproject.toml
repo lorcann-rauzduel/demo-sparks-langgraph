@@ -1,0 +1,43 @@
+[project]
+name = "demo-sparks-langgraph"
+version = "0.1.0"
+description = "Les exemples, les corrigés et un système de deep research de la formation LangGraph."
+requires-python = ">=3.12"
+dependencies = [
+    "ddgs>=9.16.1",
+    "langchain>=1.5.2",
+    "langchain-chroma>=1.2.0",
+    "langchain-groq>=1.2.1",
+    "langchain-huggingface>=1.3.0",
+    "langchain-mistralai>=1.2.0",
+    "langchain-ollama>=1.2.0",
+    "langchain-tavily>=0.2.18",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.2.24",
+    "langgraph-checkpoint-sqlite>=3.1.3",
+    "langgraph-cli[inmem]>=0.4.43",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+deep-research = "deep_research.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=9.2.0", "ruff>=0.17.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["deep-research/src/deep_research"]
+
+[tool.pytest.ini_options]
+testpaths = ["deep-research/tests"]
+pythonpath = ["deep-research/src"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint.isort]
+known-first-party = ["deep_research"]

@@ -1,0 +1,100 @@
+{"command": "Allume la lumière du salon", "tool": "set_light", "arguments": {"room": "living_room", "power": "on"}}
+{"command": "Éteins la lumière de la cuisine", "tool": "set_light", "arguments": {"room": "kitchen", "power": "off"}}
+{"command": "Tu peux allumer dans la chambre ?", "tool": "set_light", "arguments": {"room": "bedroom", "power": "on"}}
+{"command": "Coupe la lumière de la salle de bain", "tool": "set_light", "arguments": {"room": "bathroom", "power": "off"}}
+{"command": "Lumière du bureau, allumée s'il te plaît", "tool": "set_light", "arguments": {"room": "office", "power": "on"}}
+{"command": "On n'y voit rien dans la cuisine", "tool": "set_light", "arguments": {"room": "kitchen", "power": "on"}}
+{"command": "J'ai fini dans le bureau, tu peux éteindre", "tool": "set_light", "arguments": {"room": "office", "power": "off"}}
+{"command": "Éteins tout dans le salon", "tool": "set_light", "arguments": {"room": "living_room", "power": "off"}}
+{"command": "Fais de la lumière dans la salle de bain", "tool": "set_light", "arguments": {"room": "bathroom", "power": "on"}}
+{"command": "Plus besoin de lumière dans la chambre", "tool": "set_light", "arguments": {"room": "bedroom", "power": "off"}}
+{"command": "Allume dans le bureau", "tool": "set_light", "arguments": {"room": "office", "power": "on"}}
+{"command": "Éteins la lumière, je sors de la salle de bain", "tool": "set_light", "arguments": {"room": "bathroom", "power": "off"}}
+{"command": "Un peu de lumière dans le salon", "tool": "set_light", "arguments": {"room": "living_room", "power": "on"}}
+{"command": "Coupe la lumière de la chambre", "tool": "set_light", "arguments": {"room": "bedroom", "power": "off"}}
+{"command": "Allume la cuisine", "tool": "set_light", "arguments": {"room": "kitchen", "power": "on"}}
+{"command": "Il fait sombre dans la chambre", "tool": "set_light", "arguments": {"room": "bedroom", "power": "on"}}
+{"command": "Vous pouvez éteindre la lumière du bureau ?", "tool": "set_light", "arguments": {"room": "office", "power": "off"}}
+{"command": "Lumière salon off", "tool": "set_light", "arguments": {"room": "living_room", "power": "off"}}
+{"command": "Lumière cuisine on", "tool": "set_light", "arguments": {"room": "kitchen", "power": "on"}}
+{"command": "Je vais me coucher, éteins la chambre", "tool": "set_light", "arguments": {"room": "bedroom", "power": "off"}}
+{"command": "J'entre dans la salle de bain, allume", "tool": "set_light", "arguments": {"room": "bathroom", "power": "on"}}
+{"command": "Merci d'éteindre la cuisine", "tool": "set_light", "arguments": {"room": "kitchen", "power": "off"}}
+{"command": "Mets la lumière dans le bureau", "tool": "set_light", "arguments": {"room": "office", "power": "on"}}
+{"command": "La lumière du salon reste allumée, coupe-la", "tool": "set_light", "arguments": {"room": "living_room", "power": "off"}}
+{"command": "Rallume la salle de bain", "tool": "set_light", "arguments": {"room": "bathroom", "power": "on"}}
+{"command": "Mets le chauffage à 21 degrés dans le salon", "tool": "set_thermostat", "arguments": {"room": "living_room", "temperature": 21}}
+{"command": "Règle la chambre à 18 degrés", "tool": "set_thermostat", "arguments": {"room": "bedroom", "temperature": 18}}
+{"command": "Je veux 23 degrés dans la salle de bain", "tool": "set_thermostat", "arguments": {"room": "bathroom", "temperature": 23}}
+{"command": "Thermostat du bureau sur 20", "tool": "set_thermostat", "arguments": {"room": "office", "temperature": 20}}
+{"command": "Baisse la cuisine à 19 degrés", "tool": "set_thermostat", "arguments": {"room": "kitchen", "temperature": 19}}
+{"command": "Monte le chauffage du salon à 22,5", "tool": "set_thermostat", "arguments": {"room": "living_room", "temperature": 22.5}}
+{"command": "Il fait trop chaud dans la chambre, mets 17", "tool": "set_thermostat", "arguments": {"room": "bedroom", "temperature": 17}}
+{"command": "Chauffe le bureau à 21 degrés", "tool": "set_thermostat", "arguments": {"room": "office", "temperature": 21}}
+{"command": "Passe la salle de bain à 24", "tool": "set_thermostat", "arguments": {"room": "bathroom", "temperature": 24}}
+{"command": "La cuisine à 20 degrés s'il te plaît", "tool": "set_thermostat", "arguments": {"room": "kitchen", "temperature": 20}}
+{"command": "Mets 19 degrés dans le bureau", "tool": "set_thermostat", "arguments": {"room": "office", "temperature": 19}}
+{"command": "Je voudrais 22 degrés dans la chambre", "tool": "set_thermostat", "arguments": {"room": "bedroom", "temperature": 22}}
+{"command": "Chauffage de la cuisine à 21", "tool": "set_thermostat", "arguments": {"room": "kitchen", "temperature": 21}}
+{"command": "Règle le salon sur 18 degrés", "tool": "set_thermostat", "arguments": {"room": "living_room", "temperature": 18}}
+{"command": "Salle de bain à 25 degrés", "tool": "set_thermostat", "arguments": {"room": "bathroom", "temperature": 25}}
+{"command": "On gèle dans le salon, mets 23", "tool": "set_thermostat", "arguments": {"room": "living_room", "temperature": 23}}
+{"command": "Programme 16 degrés dans la chambre pour la nuit", "tool": "set_thermostat", "arguments": {"room": "bedroom", "temperature": 16}}
+{"command": "Vous pouvez régler le bureau à 22 degrés ?", "tool": "set_thermostat", "arguments": {"room": "office", "temperature": 22}}
+{"command": "Thermostat cuisine 18", "tool": "set_thermostat", "arguments": {"room": "kitchen", "temperature": 18}}
+{"command": "Augmente la salle de bain à 26 degrés", "tool": "set_thermostat", "arguments": {"room": "bathroom", "temperature": 26}}
+{"command": "Le salon à 20,5 degrés", "tool": "set_thermostat", "arguments": {"room": "living_room", "temperature": 20.5}}
+{"command": "Descends le chauffage du bureau à 17", "tool": "set_thermostat", "arguments": {"room": "office", "temperature": 17}}
+{"command": "Chambre à 19 degrés s'il te plaît", "tool": "set_thermostat", "arguments": {"room": "bedroom", "temperature": 19}}
+{"command": "Je veux qu'il fasse 22 dans la cuisine", "tool": "set_thermostat", "arguments": {"room": "kitchen", "temperature": 22}}
+{"command": "Mets la salle de bain sur 21", "tool": "set_thermostat", "arguments": {"room": "bathroom", "temperature": 21}}
+{"command": "Ouvre les volets du salon", "tool": "set_shutters", "arguments": {"room": "living_room", "position": "open"}}
+{"command": "Ferme les volets de la chambre", "tool": "set_shutters", "arguments": {"room": "bedroom", "position": "closed"}}
+{"command": "Remonte les volets de la cuisine", "tool": "set_shutters", "arguments": {"room": "kitchen", "position": "open"}}
+{"command": "Baisse les volets du bureau", "tool": "set_shutters", "arguments": {"room": "office", "position": "closed"}}
+{"command": "Le soleil tape dans le salon, ferme les volets", "tool": "set_shutters", "arguments": {"room": "living_room", "position": "closed"}}
+{"command": "Laisse entrer la lumière dans la chambre", "tool": "set_shutters", "arguments": {"room": "bedroom", "position": "open"}}
+{"command": "Ferme les volets de la salle de bain", "tool": "set_shutters", "arguments": {"room": "bathroom", "position": "closed"}}
+{"command": "Ouvre en grand les volets du bureau", "tool": "set_shutters", "arguments": {"room": "office", "position": "open"}}
+{"command": "Volets de la cuisine fermés", "tool": "set_shutters", "arguments": {"room": "kitchen", "position": "closed"}}
+{"command": "Je me lève, ouvre les volets de la salle de bain", "tool": "set_shutters", "arguments": {"room": "bathroom", "position": "open"}}
+{"command": "Ouvre les volets de la cuisine", "tool": "set_shutters", "arguments": {"room": "kitchen", "position": "open"}}
+{"command": "Ferme les volets du salon, il fait nuit", "tool": "set_shutters", "arguments": {"room": "living_room", "position": "closed"}}
+{"command": "Remonte les volets de la chambre", "tool": "set_shutters", "arguments": {"room": "bedroom", "position": "open"}}
+{"command": "Baisse les volets de la salle de bain", "tool": "set_shutters", "arguments": {"room": "bathroom", "position": "closed"}}
+{"command": "Ferme le bureau côté volets", "tool": "set_shutters", "arguments": {"room": "office", "position": "closed"}}
+{"command": "Les voisins voient tout dans la chambre, ferme les volets", "tool": "set_shutters", "arguments": {"room": "bedroom", "position": "closed"}}
+{"command": "Vous pouvez ouvrir les volets du salon ?", "tool": "set_shutters", "arguments": {"room": "living_room", "position": "open"}}
+{"command": "Volets bureau ouverts", "tool": "set_shutters", "arguments": {"room": "office", "position": "open"}}
+{"command": "Descends les volets de la cuisine", "tool": "set_shutters", "arguments": {"room": "kitchen", "position": "closed"}}
+{"command": "Il fait jour, remonte les volets de la salle de bain", "tool": "set_shutters", "arguments": {"room": "bathroom", "position": "open"}}
+{"command": "Je veux de l'ombre dans le bureau, baisse les volets", "tool": "set_shutters", "arguments": {"room": "office", "position": "closed"}}
+{"command": "Ouvre la chambre côté volets", "tool": "set_shutters", "arguments": {"room": "bedroom", "position": "open"}}
+{"command": "Ferme tout dans le salon, les volets aussi", "tool": "set_shutters", "arguments": {"room": "living_room", "position": "closed"}}
+{"command": "Fais entrer le soleil dans la cuisine", "tool": "set_shutters", "arguments": {"room": "kitchen", "position": "open"}}
+{"command": "Merci de fermer les volets de la salle de bain", "tool": "set_shutters", "arguments": {"room": "bathroom", "position": "closed"}}
+{"command": "Quelle température fait-il dans le salon ?", "tool": "read_sensor", "arguments": {"room": "living_room", "sensor": "temperature"}}
+{"command": "Combien de degrés dans la chambre ?", "tool": "read_sensor", "arguments": {"room": "bedroom", "sensor": "temperature"}}
+{"command": "Quel est le taux d'humidité de la salle de bain ?", "tool": "read_sensor", "arguments": {"room": "bathroom", "sensor": "humidity"}}
+{"command": "Il fait combien dans le bureau ?", "tool": "read_sensor", "arguments": {"room": "office", "sensor": "temperature"}}
+{"command": "L'air est humide dans la cuisine ?", "tool": "read_sensor", "arguments": {"room": "kitchen", "sensor": "humidity"}}
+{"command": "Donne-moi l'humidité du salon", "tool": "read_sensor", "arguments": {"room": "living_room", "sensor": "humidity"}}
+{"command": "Température actuelle de la cuisine ?", "tool": "read_sensor", "arguments": {"room": "kitchen", "sensor": "temperature"}}
+{"command": "Mesure l'humidité dans la chambre", "tool": "read_sensor", "arguments": {"room": "bedroom", "sensor": "humidity"}}
+{"command": "Il fait froid dans la salle de bain ? Donne la température", "tool": "read_sensor", "arguments": {"room": "bathroom", "sensor": "temperature"}}
+{"command": "Vérifie l'humidité du bureau", "tool": "read_sensor", "arguments": {"room": "office", "sensor": "humidity"}}
+{"command": "Quelle est la température de la chambre ?", "tool": "read_sensor", "arguments": {"room": "bedroom", "sensor": "temperature"}}
+{"command": "Humidité dans la cuisine ?", "tool": "read_sensor", "arguments": {"room": "kitchen", "sensor": "humidity"}}
+{"command": "Il fait combien de degrés dans la salle de bain ?", "tool": "read_sensor", "arguments": {"room": "bathroom", "sensor": "temperature"}}
+{"command": "Le salon est-il humide ?", "tool": "read_sensor", "arguments": {"room": "living_room", "sensor": "humidity"}}
+{"command": "Donne la température du bureau", "tool": "read_sensor", "arguments": {"room": "office", "sensor": "temperature"}}
+{"command": "Vous pouvez me dire la température du salon ?", "tool": "read_sensor", "arguments": {"room": "living_room", "sensor": "temperature"}}
+{"command": "Humidité bureau", "tool": "read_sensor", "arguments": {"room": "office", "sensor": "humidity"}}
+{"command": "Est-ce qu'il fait chaud dans la cuisine ?", "tool": "read_sensor", "arguments": {"room": "kitchen", "sensor": "temperature"}}
+{"command": "Le miroir est plein de buée, quelle humidité dans la salle de bain ?", "tool": "read_sensor", "arguments": {"room": "bathroom", "sensor": "humidity"}}
+{"command": "Lis le capteur de température de la chambre", "tool": "read_sensor", "arguments": {"room": "bedroom", "sensor": "temperature"}}
+{"command": "Quel taux d'humidité dans la chambre ?", "tool": "read_sensor", "arguments": {"room": "bedroom", "sensor": "humidity"}}
+{"command": "Température du bureau en ce moment ?", "tool": "read_sensor", "arguments": {"room": "office", "sensor": "temperature"}}
+{"command": "Combien d'humidité dans le salon ?", "tool": "read_sensor", "arguments": {"room": "living_room", "sensor": "humidity"}}
+{"command": "Donne-moi les degrés de la cuisine", "tool": "read_sensor", "arguments": {"room": "kitchen", "sensor": "temperature"}}
+{"command": "Capteur d'humidité de la salle de bain, s'il te plaît", "tool": "read_sensor", "arguments": {"room": "bathroom", "sensor": "humidity"}}

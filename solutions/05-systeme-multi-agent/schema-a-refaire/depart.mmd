@@ -1,0 +1,33 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__("[<p>__start__</p>]"):::first
+	plan(plan)
+	write_section(write_section)
+	assemble(assemble)
+	verify(verify)
+	__end__("[<p>__end__</p>]"):::last
+	__start__ --> plan;
+	assemble -.-> __end__;
+	assemble -.-> verify;
+	assistant\3a__end__ -.-> write_section;
+	plan --> assistant\3a__start__;
+	write_section --> assemble;
+	verify --> __end__;
+	subgraph assistant
+	assistant\3a__start__(<p>__start__</p>)
+	assistant\3amodel(model)
+	assistant\3atools(tools<hr/><small><em>__tools = web_search, download_page, count_words, extract_urls, make_table</em></small>)
+	assistant\3a__end__(<p>__end__</p>)
+	assistant\3a__end__ -.-> assistant\3a__start__;
+	assistant\3a__start__ --> assistant\3amodel;
+	assistant\3amodel -.-> assistant\3a__end__;
+	assistant\3amodel -.-> assistant\3atools;
+	assistant\3atools -.-> assistant\3amodel;
+	end
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
